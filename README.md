@@ -14,7 +14,7 @@ Full Stack Developer with 3+ years of experience building production-grade Next.
 
 <h2 align="center">Technologies</h2>
 
-![My Skills] (https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,next,cypress,python,vite,npm,bootstrap,postman,vscode,netlify,render,jira)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,next,cypress,python,vite,npm,bootstrap,postman,vscode,netlify,render,jira)
 
 
 <p align="center">
